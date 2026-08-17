@@ -1,0 +1,51 @@
+CONFIDENTIAL TPA RECORD - MEDICAL CLAIMS AUDIT ENGINE GROUND TRUTH
+OCR VERIFIED DATA
+CASE FILE #01: CORPORATE HEALTH INSURANCE POLICY
+Insurer: Apex Health General Insurance Corporate Name: AlphaOmega Analytics
+Policy Number: APX-2026-20001 Employee ID: EMP-7001
+Patient Name: Ananya Chatterjee (Fictional) Sum Insured: INR 6,00,000
+Room Eligibility: Standard Private AC Room (Cap: INR 5,000) Co-payment: Nil
+CASHLESS PRE-AUTHORIZATION REQUEST FORM
+Hospital Provider: Metro Care Hospital (Orthopaedics DeNpAt)BH Status: Accredited
+Date of Admission: 18-Jun-2026 Expected LOS: 5 Days
+Provisional Diagnosis: Acute Management of Orthopaedics CPoronpdoitsioend Procedure: Surgical Intervention / Management
+ENHANCEMENT REQUEST LOG
+Request Date/Time Requested Amt (INR) Justification Offered Status
+20-Jun-2026 11:00 AM INR 1,20,000 Sudden clinical deterioration requiring extended ICU observAaptiopnro.ved by TPA
+Page 1 of 3
+CONFIDENTIAL TPA RECORD - MEDICAL CLAIMS AUDIT ENGINE GROUND TRUTH
+FINAL ITEMIZATION HOSPITAL LEDGER BILLING REPORT
+* TARGET SYSTEM GROUND TRUTH NOTATION: Injected Anomaly -> Implant Cost Inflation & Duplicate Serial
+Date Billing Category Service / Consumable Line Item Description Qty Unit Rate (INR) Net Total (INR)
+18-Jun-2026 Room Rent Private AC Room Charges (Standard Dynamic) 4 4800 19200
+18-Jun-2026 Professional Fee Treating Specialist Consultation Visit 4 2000 8000
+19-Jun-2026 OT Charges Operation Theatre Overhead & Maintenance Package 1 35000 35000
+19-Jun-2026 Anesthesia General Anesthesia Administration Charges 1 15000 15000
+19-Jun-2026 Radiology High Resolution Contrast Computed Tomography (HRCT) 1 8500 8500
+19-Jun-2026 Laboratory Complete Blood Count (CBC) Automation 2 650 1300
+19-Jun-2026 Laboratory Liver Function Test (LFT) Profile Panel 1 1750 1750
+19-Jun-2026 Laboratory Renal Function Test (RFT) with Electrolytes 1 1400 1400
+20-Jun-2026 Pharmacy Injection Pantocid 40mg IV 6 120 720
+20-Jun-2026 Pharmacy Injection Monocef 1gm IV Antibiotic 8 450 3600
+21-Jun-2026 Consumables Sterile Disposables, Gloves, Gowns, Masks Pack 1 4500 4500
+21-Jun-2026 Nursing Charges Ward Nursing Care & Monitoring Allocation 4 1500 6000
+21-Jun-2026 Pharmacy Injection Monocef 1gm IV Antibiotic (Duplicate Line) 8 450 3600
+21-Jun-2026 Laboratory Liver Function Test (LFT) Profile Panel (Duplicate Charge) 1 1750 1750
+Page 2 of 3
+CONFIDENTIAL TPA RECORD - MEDICAL CLAIMS AUDIT ENGINE GROUND TRUTH
+CLINICAL DISCHARGE SUMMARY & PROGRESS PROFILE
+Chief Complaints: Fictional patient presented with sub-acute onset of symptoms relative to Orthopaedics parameters. Clinical
+Evaluation: Vital markers tracked systematically. Diagnostic lab matrices indicate metabolic baseline stabilization. Surgical /
+Procedural Operative Notes: The scheduled clinical intervention was concluded seamlessly via standard sterile protocols. No
+post-operative complications recorded across monitoring timelines. Condition at Discharge: Patient is fully ambulatory,
+conscious, alert, hemodynamically optimal, and stable. Discharge Medication Advice: Standard oral therapy for 10 days. Follow
+up in outpatient clinic next week.
+DAILY PROGRESS & NURSING OBSERVATION FLOW LOG
+Day/Hour Attending Doctor Progress Entry Summary Notes Nursing Flow Observation Summary
+Day 1 Patient admitted via triage. Vitals monitored. Stable. Admitted to unit. Baseline vitals checked. Route clear.
+Day 2 Scheduled procedure executed smoothly. Post-op orders given.Pre-op preparation completed. Shifted to OT. Post-op stable.
+Day 3 Vitals normal. Pain index controlled under medication. Dressing checked. Urine output optimal. Meds administered.
+Day 4 Patient fits criteria for physical discharge clearance. Discharge procedures finalized. Patient educated on vitals.
+Informed Legal Consents Obtained: Procedure Consent Form, General Anesthesia High-Risk Consent Form on file via verified
+digital thumbprint verification.
+Page 3 of 3
